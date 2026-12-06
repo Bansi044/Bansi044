@@ -1,0 +1,12 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="34" viewBox="0 0 1200 34">
+<defs>
+  <linearGradient id="sl" x1="0" x2="1">
+    <stop offset="0" stop-color="#2DD4BF" stop-opacity="0"/><stop offset=".15" stop-color="#2DD4BF" stop-opacity=".6"/>
+    <stop offset=".5" stop-color="#FBBF24" stop-opacity=".7"/><stop offset=".85" stop-color="#38BDF8" stop-opacity=".6"/><stop offset="1" stop-color="#38BDF8" stop-opacity="0"/>
+  </linearGradient>
+  <filter id="glow" x="-200%" y="-200%" width="500%" height="500%">
+    <feGaussianBlur stdDeviation="3" result="b"/><feMerge><feMergeNode in="b"/><feMergeNode in="SourceGraphic"/></feMerge></filter>
+</defs>
+<polyline points="0,11.7 30,9.6 60,14.0 90,20.7 120,11.2 150,11.4 180,6.9 210,14.1 240,8.2 270,15.2 300,13.0 330,8.7 360,11.5 390,7.0 420,7.2 450,5.0 480,5.0 510,15.2 540,8.9 570,13.4 600,18.4 630,15.2 660,18.5 690,11.6 720,14.7 750,14.9 780,21.7 810,22.8 840,20.0 870,11.4 900,12.2 930,19.6 960,19.4 990,11.7 1020,20.3 1050,20.5 1080,14.4 1110,17.3 1140,18.0 1170,18.5 1200,10.7" fill="none" stroke="url(#sl)" stroke-width="1.6" stroke-linejoin="round"/>
+<circle r="3.5" fill="#FBBF24" filter="url(#glow)"><animateMotion dur="6s" repeatCount="indefinite" path="M0,11.7 L30,9.6 L60,14.0 L90,20.7 L120,11.2 L150,11.4 L180,6.9 L210,14.1 L240,8.2 L270,15.2 L300,13.0 L330,8.7 L360,11.5 L390,7.0 L420,7.2 L450,5.0 L480,5.0 L510,15.2 L540,8.9 L570,13.4 L600,18.4 L630,15.2 L660,18.5 L690,11.6 L720,14.7 L750,14.9 L780,21.7 L810,22.8 L840,20.0 L870,11.4 L900,12.2 L930,19.6 L960,19.4 L990,11.7 L1020,20.3 L1050,20.5 L1080,14.4 L1110,17.3 L1140,18.0 L1170,18.5 L1200,10.7"/></circle>
+</svg>
